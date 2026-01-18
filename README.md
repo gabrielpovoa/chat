@@ -1,36 +1,150 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💬 Chat App (React + Next.js)
 
-## Getting Started
+A modern chat interface built with **Next.js (App Router)**, **React Context**, **TypeScript**, and **TailwindCSS**.
+This project focuses on clean architecture, strong typing, and a polished UI inspired by **Instagram Direct Messages**.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+* 👤 User name input before entering the chat
+* 💬 Chat interface with message bubbles
+* 🎨 Instagram-style gradient for your messages
+* ⬅️ Messages from other users aligned to the left
+* ➡️ Your messages aligned to the right
+* 🟢 Online indicator in the chat header
+* ⌨️ Send messages using the **Enter** key
+* 🧠 Global state using **React Context + Reducer**
+* 🌙 Fully styled for **dark mode**
+
+---
+
+## 🖼️ Screenshots
+
+### User name input
+
+![User name input](./public/screenshots/name-input.png)
+
+### Chat interface
+
+![Chat interface](./public/screenshots/chat.png)
+
+> ℹ️ Place your screenshots inside `public/screenshots/`
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js** (App Router)
+* **React**
+* **TypeScript**
+* **Tailwind CSS**
+* **Context API + useReducer**
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+├── app/                # Next.js app router
+├── components/         # UI components (Chat, ChatMessage, ChatInput, NameInput)
+├── contexts/           # UserContext & ChatContext
+├── reducers/           # Chat reducer
+├── types/              # Shared TypeScript types
+└── styles/             # Global styles (Tailwind)
+```
+
+---
+
+## 🚀 How to Run the Project
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/your-username/chat-app.git
+cd chat-app
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+# or
+yarn install
+```
+
+### 3️⃣ Run the development server
 
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 4️⃣ Open in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧠 How It Works
 
-To learn more about Next.js, take a look at the following resources:
+### User Flow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. User enters their name
+2. Name is stored globally using `UserContext`
+3. Chat UI is rendered after the name is set
+4. Messages are handled by `ChatContext` using a reducer
+5. Messages are displayed as chat bubbles
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📌 Contexts Overview
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### UserContext
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Stores the current user name
+* Provides `useUser()` hook
+
+### ChatContext
+
+* Stores chat history
+* Handles adding messages
+* Provides `useChat()` hook
+
+Both hooks **throw an error** if used outside their providers — ensuring safe usage.
+
+---
+
+## 🎨 UI & Design Decisions
+
+* Inspired by **Instagram Direct Messages**
+* Gradient messages for the current user
+* Soft borders and glassmorphism effects
+* Responsive layout with Tailwind utilities
+
+---
+
+## 🔮 Future Improvements
+
+* 🗑️ Delete / edit messages
+* ✏️ Typing indicator
+* ⏱️ Message timestamps
+* 💾 Persist messages with localStorage or database
+* 📱 Mobile gestures (long press, swipe)
+
+---
+
+## 📄 License
+
+This project is open-source and free to use for learning and experimentation.
+
+---
+
+## 👨‍💻 Author
+
+Developed by **João Gabriel Póvoa**
+Feel free to improve, fork, and experiment 🚀
