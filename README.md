@@ -48,11 +48,10 @@ This project focuses on clean architecture, strong typing, and a polished UI ins
 ```bash
 src/
 ├── app/                # Next.js app router
-├── components/         # UI components (Chat, ChatMessage, ChatInput, NameInput)
+├── components/         # UI components (Chat, ChatMessage, ChatInput NameInput)
 ├── contexts/           # UserContext & ChatContext
 ├── reducers/           # Chat reducer
-├── types/              # Shared TypeScript types
-└── styles/             # Global styles (Tailwind)
+└── types/              # Shared TypeScript types
 ```
 
 ---
